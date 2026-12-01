@@ -17,7 +17,7 @@ def day01():
             count_map[e] += 1
 
     e_occ = [(e, occurrence) for e, occurrence in count_map.items()]
-    e_occ.sort(reverse=True, key=lambda tuple: tuple[1])
+    e_occ.sort(reverse=False, key=lambda tuple: tuple[1])
 
     max0 = e_occ[0][0]
     max1 = e_occ[1][0]
