@@ -16,6 +16,7 @@
         buildInputs = with pkgs; [
           just
           python3
+          ruff
         ];
       };
     };

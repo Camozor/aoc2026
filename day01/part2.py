@@ -1,5 +1,6 @@
 from pathlib import Path
 
+
 def read_data() -> list[int]:
     path = Path(__file__).parent / "real.txt"
     file = path.open(encoding="utf-8")
@@ -16,7 +17,7 @@ def day01():
     for e in data:
         if not count_map.get(e):
             count_map[e] = 1
-        else: 
+        else:
             count_map[e] += 1
 
     e_occ = [(e, occurrence) for e, occurrence in count_map.items()]
