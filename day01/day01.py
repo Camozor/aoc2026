@@ -1,5 +1,8 @@
+from pathlib import Path
+
 def read_data() -> list[int]:
-    file = open("day01.txt", encoding="utf-8")
+    path = Path(__file__).parent / "real.txt"
+    file = path.open(encoding="utf-8")
     content = file.read()
     lines = content.splitlines()
 
