@@ -8,3 +8,5 @@ day01-2:
 
 day02-1:
 				python day02/part1.py
+day02-2:
+				python day02/part2.py

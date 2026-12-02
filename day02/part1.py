@@ -14,18 +14,10 @@ def from_char(c: str) -> int:
     return pos_by_char[c]
 
 
-char_by_pos = {0: "r", 1: "o", 2: "y", 3: "g", 4: "b", 5: "v"}
-
-
-def from_int(pos: int) -> str:
-    return char_by_pos[pos]
-
-
-def day02():
-    program = read_data()
+def part1(program):
     distance = 0
-
     current_pos = 0
+
     for c in program:
         destination_pos = from_char(c)
         increment_distance = (destination_pos - current_pos) % 6
@@ -37,5 +29,6 @@ def day02():
     return distance
 
 
-result = day02()
+program = read_data()
+result = part1(program)
 print(result)
